@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Deep Sea Rescue</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="container">
+    <h1>Deep Sea Rescue</h1>
+
+    <p class="subtitle">
+      Beneath the Surface: Discover what is hidden under the ocean.
+    </p>
+
+    <div class="stats">
+      <span>Score: <span id="score">0</span></span>
+      <span>Lives: <span id="lives">3</span></span>
+      <span>Time: <span id="time">30</span>s</span>
+    </div>
+
+    <canvas id="gameCanvas" width="700" height="400"></canvas>
+
+    <div class="buttons">
+      <button onclick="startGame()">Start Game</button>
+      <button onclick="resetGame()">Reset</button>
+    </div>
+
+    <p id="message">
+      Use arrow keys to move. Collect plastic bottles and avoid jellyfish.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
